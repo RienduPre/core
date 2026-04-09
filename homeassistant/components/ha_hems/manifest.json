@@ -1,0 +1,10 @@
+{
+  "domain": "ha_hems",
+  "name": "HA HEMS",
+  "codeowners": ["@ha_hems"],
+  "config_flow": true,
+  "documentation": "https://www.home-assistant.io/integrations/ha_hems",
+  "integration_type": "helper",
+  "iot_class": "calculated",
+  "single_config_entry": true
+}

@@ -1,0 +1,45 @@
+{
+  "config": {
+    "abort": {
+      "single_instance_allowed": "[%key:common::config_flow::abort::single_instance_allowed%]"
+    },
+    "error": {
+      "duplicate_entity": "Each HEMS role must use a different entity"
+    },
+    "step": {
+      "user": {
+        "data": {
+          "battery_power_entity": "Battery power sensor",
+          "battery_soc_entity": "Battery state of charge sensor",
+          "electricity_price_entity": "Electricity price sensor",
+          "ev_charger_power_entity": "EV charger power sensor",
+          "grid_power_entity": "Grid power sensor",
+          "home_consumption_power_entity": "Home consumption power sensor",
+          "name": "Name",
+          "solar_production_power_entity": "Solar production power sensor"
+        },
+        "description": "Map existing Home Assistant entities into HA HEMS roles."
+      }
+    }
+  },
+  "options": {
+    "error": {
+      "duplicate_entity": "Each HEMS role must use a different entity"
+    },
+    "step": {
+      "init": {
+        "data": {
+          "battery_power_entity": "Battery power sensor",
+          "battery_soc_entity": "Battery state of charge sensor",
+          "electricity_price_entity": "Electricity price sensor",
+          "ev_charger_power_entity": "EV charger power sensor",
+          "grid_power_entity": "Grid power sensor",
+          "home_consumption_power_entity": "Home consumption power sensor",
+          "name": "Name",
+          "solar_production_power_entity": "Solar production power sensor"
+        },
+        "description": "Update the entities HA HEMS should use."
+      }
+    }
+  }
+}
