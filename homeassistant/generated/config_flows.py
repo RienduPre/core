@@ -11,6 +11,7 @@ FLOWS = {
         "generic_thermostat",
         "group",
         "history_stats",
+        "ha_hems",
         "integration",
         "min_max",
         "mold_indicator",

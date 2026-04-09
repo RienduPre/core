@@ -8218,6 +8218,13 @@
       "config_flow": true,
       "iot_class": "calculated"
     },
+    "ha_hems": {
+      "name": "HA HEMS",
+      "integration_type": "helper",
+      "config_flow": true,
+      "iot_class": "calculated",
+      "single_config_entry": true
+    },
     "history_stats": {
       "integration_type": "helper",
       "config_flow": true,
